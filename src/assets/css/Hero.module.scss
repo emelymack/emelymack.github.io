@@ -1,17 +1,19 @@
-.banner{
+.Hero{
   background-image: linear-gradient(to right,rgba(245,245,245,.7),rgba(245,245,245,.7)), url(../img/bg-banner.svg);
   padding-bottom: 30px;
-  .bannerImg{
+  display: flex;
+  height: 100%;
+  .HeroImg{
     width: 100%;
   }
   .title {
     color: var(--primary);
-    font-weight: 600 !important;
+    font-weight: 100 !important;
   }
 }
 
 @media(min-width: 576px) and (max-width: 991px){
-  .bannerImg{
+  .HeroImg{
     width: 70% !important;
   }
 }

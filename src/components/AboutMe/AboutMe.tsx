@@ -13,10 +13,10 @@ export const AboutMe = () => {
   const title = (language === 'eng') ? 'About Me' : 'Sobre mí'
 
   return (
-    <div id='aboutMe' className={`${style.aboutMe} container py-5`} data-aos="fade-up">
+    <div id='about' className={`${style.aboutMe} container py-5`}>
       <h1 className="secondary fw-bold text-center mb-5 title">{title}</h1>
       <AboutMeTxt />
-      <div style={{width: '90%'}} className='mx-auto' data-aos="fade-up">
+      <div style={{width: '90%'}} className='mx-auto'>
         <Tabs
           defaultActiveKey="skills"
           id="about-me-tabs"

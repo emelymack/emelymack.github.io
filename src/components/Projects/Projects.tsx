@@ -50,7 +50,7 @@ export const Projects = () => {
   }
 
   return (
-    <div id="projects" className="container pt-5" data-aos="fade-up">
+    <div id="work" className="container pt-5">
       <div className="text-center title">
         <h1 className="fw-bold text-center mb-3">{title}</h1>
         <span style={{fontSize: '18px'}}>{subtitle}</span>

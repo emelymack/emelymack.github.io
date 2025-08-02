@@ -8,7 +8,7 @@ export const Contact = () => {
   const title = (language === 'eng') ? 'Contact' : 'Contacto'
 
   return (  
-    <div id="contact" className="container pt-5" data-aos="fade-up">
+    <div id="contact" className="container pt-5">
       <div className="text-center">
         <h1 className="fw-bold text-center mb-0">{title}</h1>
       </div>

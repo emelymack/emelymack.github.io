@@ -27,8 +27,8 @@ export const Header = () => {
         </Navbar.Toggle>
         <Navbar.Collapse id="basic-navbar-nav" className=' justify-content-end w-100'>
           <Nav className={`d-flex align-items-center justify-content-between  ${style.nav}`}>
-            <Nav.Link className={style.navLink} href="#aboutMe">{(lang === 'eng') ? 'About me' : 'Sobre mí'}</Nav.Link>
-            <Nav.Link className={style.navLink} href="#projects">{(lang === 'eng') ? 'Projects' : 'Proyectos'}</Nav.Link>
+            <Nav.Link className={style.navLink} href="#about">{(lang === 'eng') ? 'About me' : 'Sobre mí'}</Nav.Link>
+            <Nav.Link className={style.navLink} href="#work">{(lang === 'eng') ? 'Projects' : 'Proyectos'}</Nav.Link>
             <Nav.Link className={style.navLink} href="#contact">{(lang === 'eng') ? 'Contact' : 'Contacto'}</Nav.Link>
             <a className={style.navLink} href={cv} download="MackEmely-FullStackDeveloper.pdf"><Button variant="outline-secondary" className={`${scroll.btnHeaderClass} btn-header px-3`}>
               <FontAwesomeIcon icon={faDownload} className='me-1' /> {(lang === 'eng') ? 'Download CV' : 'Descargar CV'}</Button>

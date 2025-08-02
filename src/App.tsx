@@ -10,7 +10,6 @@ import { useAppDispatch } from './hooks/hooks';
 const AOS = require('aos');
 
 function App() {
-  // const [ isScrolling, setIsScrolling ] = useState(false)
   const dispatch = useAppDispatch()
 
   useEffect(() => {
@@ -25,11 +24,6 @@ function App() {
         <Layout children={<Content />} />
       </div>
   );
-}
-
-function scrolling() {
-  
-  
 }
 
 export default App;

@@ -1,0 +1,35 @@
+.navbarContainer {
+  position: absolute;
+  top: 92%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.navGroup {
+  background-color: rgba(219, 219, 231, 0.951);
+  border-radius: 25px !important;
+
+  .navItem {
+    background-color: none;
+    border: none;
+    border-radius: 25px !important;
+    padding: 10px 25px;
+    z-index: 10;
+
+    .navItemLink {
+      color: #000;
+      font-size: 16px;
+      text-decoration: none;
+      padding: 10px 0;
+    }
+
+    &Active {
+      background-color: #000;
+      .navItemLink {
+        color: #fff;
+      }
+    }
+
+    
+  }
+}
